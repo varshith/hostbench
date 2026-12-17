@@ -1,10 +1,10 @@
 {
  "month": "2026-12",
- "generatedAt": "2026-12-17T07:18:32.673Z",
+ "generatedAt": "2026-12-17T14:27:55.845Z",
  "periodStart": "2026-12-01T10:54:17.719Z",
- "periodEnd": "2026-12-17T07:18:30.900Z",
+ "periodEnd": "2026-12-17T14:27:54.010Z",
  "partial": true,
- "sampleCount": 5952,
+ "sampleCount": 6144,
  "hostCount": 24,
  "ranking": [
   {
@@ -15,7 +15,7 @@
    "ttfbP95": 214,
    "totalP50": 43,
    "availability": 100,
-   "n": 248,
+   "n": 256,
    "prevTtfbP50": 46,
    "deltaTtfbP50": -6
   },
@@ -24,10 +24,10 @@
    "name": "Fly.io",
    "measurementKind": "reference",
    "ttfbP50": 52,
-   "ttfbP95": 574,
+   "ttfbP95": 578,
    "totalP50": 54,
    "availability": 100,
-   "n": 248,
+   "n": 256,
    "prevTtfbP50": 49,
    "deltaTtfbP50": 3
   },
@@ -35,23 +35,23 @@
    "slug": "vercel",
    "name": "Vercel",
    "measurementKind": "reference",
-   "ttfbP50": 77,
+   "ttfbP50": 75,
    "ttfbP95": 422,
-   "totalP50": 82,
+   "totalP50": 78,
    "availability": 100,
-   "n": 248,
+   "n": 256,
    "prevTtfbP50": 70,
-   "deltaTtfbP50": 7
+   "deltaTtfbP50": 5
   },
   {
    "slug": "aws-amplify-hosting",
    "name": "AWS Amplify Hosting",
    "measurementKind": "reference",
    "ttfbP50": 77,
-   "ttfbP95": 525,
+   "ttfbP95": 540,
    "totalP50": 78,
    "availability": 100,
-   "n": 248,
+   "n": 256,
    "prevTtfbP50": 76,
    "deltaTtfbP50": 1
   },
@@ -60,10 +60,10 @@
    "name": "Railway",
    "measurementKind": "reference",
    "ttfbP50": 91,
-   "ttfbP95": 584,
+   "ttfbP95": 586,
    "totalP50": 96,
    "availability": 98.4,
-   "n": 248,
+   "n": 256,
    "prevTtfbP50": 92,
    "deltaTtfbP50": -1
   },
@@ -75,7 +75,7 @@
    "ttfbP95": 582,
    "totalP50": 119,
    "availability": 99.2,
-   "n": 248,
+   "n": 256,
    "prevTtfbP50": 130,
    "deltaTtfbP50": -17
   },
@@ -84,10 +84,10 @@
    "name": "DigitalOcean App Platform",
    "measurementKind": "reference",
    "ttfbP50": 124,
-   "ttfbP95": 433,
+   "ttfbP95": 461,
    "totalP50": 129,
    "availability": 100,
-   "n": 248,
+   "n": 256,
    "prevTtfbP50": 123,
    "deltaTtfbP50": 1
   },
@@ -95,13 +95,13 @@
    "slug": "cloudflare-workers",
    "name": "Cloudflare Workers (Static Assets)",
    "measurementKind": "reference",
-   "ttfbP50": 124,
-   "ttfbP95": 365,
-   "totalP50": 129,
+   "ttfbP50": 128,
+   "ttfbP95": 370,
+   "totalP50": 131,
    "availability": 99.2,
-   "n": 248,
+   "n": 256,
    "prevTtfbP50": 127,
-   "deltaTtfbP50": -3
+   "deltaTtfbP50": 1
   },
   {
    "slug": "northflank",
@@ -111,7 +111,7 @@
    "ttfbP95": 1228,
    "totalP50": 191,
    "availability": 100,
-   "n": 248,
+   "n": 256,
    "prevTtfbP50": 234,
    "deltaTtfbP50": -45
   },
@@ -123,7 +123,7 @@
    "ttfbP95": 496,
    "totalP50": 199,
    "availability": 100,
-   "n": 248,
+   "n": 256,
    "prevTtfbP50": 205,
    "deltaTtfbP50": -8
   },
@@ -131,13 +131,13 @@
    "slug": "cloudflare-pages",
    "name": "Cloudflare Pages",
    "measurementKind": "reference",
-   "ttfbP50": 205,
-   "ttfbP95": 791,
+   "ttfbP50": 203,
+   "ttfbP95": 803,
    "totalP50": 206,
    "availability": 100,
-   "n": 248,
+   "n": 256,
    "prevTtfbP50": 210,
-   "deltaTtfbP50": -5
+   "deltaTtfbP50": -7
   },
   {
    "slug": "azure-static-web-apps",
@@ -147,7 +147,7 @@
    "ttfbP95": 799,
    "totalP50": 289,
    "availability": 100,
-   "n": 248,
+   "n": 256,
    "prevTtfbP50": 284,
    "deltaTtfbP50": 3
   },
@@ -155,23 +155,23 @@
    "slug": "netlify",
    "name": "Netlify",
    "measurementKind": "reference",
-   "ttfbP50": 293,
+   "ttfbP50": 294,
    "ttfbP95": 587,
-   "totalP50": 295,
+   "totalP50": 297,
    "availability": 100,
-   "n": 248,
+   "n": 256,
    "prevTtfbP50": 418,
-   "deltaTtfbP50": -125
+   "deltaTtfbP50": -124
   },
   {
    "slug": "heroku",
    "name": "Heroku",
    "measurementKind": "reference",
    "ttfbP50": 312,
-   "ttfbP95": 861,
+   "ttfbP95": 892,
    "totalP50": 312,
    "availability": 100,
-   "n": 248,
+   "n": 256,
    "prevTtfbP50": 310,
    "deltaTtfbP50": 2
   },
@@ -179,13 +179,13 @@
    "slug": "render",
    "name": "Render",
    "measurementKind": "reference",
-   "ttfbP50": 353,
-   "ttfbP95": 521,
-   "totalP50": 354,
+   "ttfbP50": 354,
+   "ttfbP95": 525,
+   "totalP50": 356,
    "availability": 100,
-   "n": 248,
+   "n": 256,
    "prevTtfbP50": 350,
-   "deltaTtfbP50": 3
+   "deltaTtfbP50": 4
   },
   {
    "slug": "deno-deploy",
@@ -195,7 +195,7 @@
    "ttfbP95": 1000,
    "totalP50": 380,
    "availability": 100,
-   "n": 248,
+   "n": 256,
    "prevTtfbP50": 368,
    "deltaTtfbP50": 12
   },
@@ -203,35 +203,35 @@
    "slug": "fastly-compute",
    "name": "Fastly Compute",
    "measurementKind": "reference",
-   "ttfbP50": 385,
-   "ttfbP95": 1145,
-   "totalP50": 385,
+   "ttfbP50": 386,
+   "ttfbP95": 1152,
+   "totalP50": 387,
    "availability": 100,
-   "n": 248,
+   "n": 256,
    "prevTtfbP50": 330,
-   "deltaTtfbP50": 55
+   "deltaTtfbP50": 56
   },
   {
    "slug": "gitlab-pages",
    "name": "GitLab Pages",
    "measurementKind": "reference",
-   "ttfbP50": 396,
+   "ttfbP50": 399,
    "ttfbP95": 827,
-   "totalP50": 396,
+   "totalP50": 400,
    "availability": 100,
-   "n": 248,
+   "n": 256,
    "prevTtfbP50": 428,
-   "deltaTtfbP50": -32
+   "deltaTtfbP50": -29
   },
   {
    "slug": "codeberg-pages",
    "name": "Codeberg Pages",
    "measurementKind": "reference",
    "ttfbP50": 460,
-   "ttfbP95": 983,
-   "totalP50": 492,
+   "ttfbP95": 991,
+   "totalP50": 493,
    "availability": 100,
-   "n": 248,
+   "n": 256,
    "prevTtfbP50": 464,
    "deltaTtfbP50": -4
   },
@@ -239,13 +239,13 @@
    "slug": "upsun",
    "name": "Upsun (Platform.sh)",
    "measurementKind": "reference",
-   "ttfbP50": 525,
+   "ttfbP50": 526,
    "ttfbP95": 1154,
-   "totalP50": 525,
+   "totalP50": 527,
    "availability": 98.8,
-   "n": 248,
+   "n": 256,
    "prevTtfbP50": 516,
-   "deltaTtfbP50": 9
+   "deltaTtfbP50": 10
   },
   {
    "slug": "appwrite-sites",
@@ -255,7 +255,7 @@
    "ttfbP95": 2093,
    "totalP50": 641,
    "availability": 99.2,
-   "n": 248,
+   "n": 256,
    "prevTtfbP50": 652,
    "deltaTtfbP50": -15
   },
@@ -263,13 +263,13 @@
    "slug": "surge",
    "name": "Surge",
    "measurementKind": "reference",
-   "ttfbP50": 715,
+   "ttfbP50": 712,
    "ttfbP95": 1689,
-   "totalP50": 715,
+   "totalP50": 712,
    "availability": 100,
-   "n": 248,
+   "n": 256,
    "prevTtfbP50": 735,
-   "deltaTtfbP50": -20
+   "deltaTtfbP50": -23
   },
   {
    "slug": "koyeb",
@@ -279,7 +279,7 @@
    "ttfbP95": null,
    "totalP50": null,
    "availability": 0,
-   "n": 248,
+   "n": 256,
    "prevTtfbP50": 4951,
    "deltaTtfbP50": null
   },
@@ -291,7 +291,7 @@
    "ttfbP95": null,
    "totalP50": null,
    "availability": 0,
-   "n": 248,
+   "n": 256,
    "prevTtfbP50": 189,
    "deltaTtfbP50": null
   }
@@ -313,13 +313,13 @@
    "region": "canada",
    "slug": "fly-io",
    "name": "Fly.io",
-   "ttfbP50": 60
+   "ttfbP50": 59
   },
   {
    "region": "western-europe",
    "slug": "fly-io",
    "name": "Fly.io",
-   "ttfbP50": 50
+   "ttfbP50": 49
   },
   {
    "region": "uk",
@@ -341,9 +341,9 @@
   },
   {
    "region": "australia",
-   "slug": "fly-io",
-   "name": "Fly.io",
-   "ttfbP50": 30
+   "slug": "firebase-hosting",
+   "name": "Firebase Hosting",
+   "ttfbP50": 26
   }
  ],
  "regionTables": {
@@ -354,15 +354,15 @@
     "ttfbP50": 33,
     "ttfbP95": 91,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "firebase-hosting",
     "name": "Firebase Hosting",
-    "ttfbP50": 42,
+    "ttfbP50": 39,
     "ttfbP95": 203,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "heroku",
@@ -370,7 +370,15 @@
     "ttfbP50": 49,
     "ttfbP95": 90,
     "availability": 100,
-    "n": 31
+    "n": 32
+   },
+   {
+    "slug": "vercel",
+    "name": "Vercel",
+    "ttfbP50": 50,
+    "ttfbP95": 106,
+    "availability": 100,
+    "n": 32
    },
    {
     "slug": "railway",
@@ -378,39 +386,31 @@
     "ttfbP50": 53,
     "ttfbP95": 152,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "wasmer-edge",
     "name": "Wasmer Edge",
     "ttfbP50": 55,
     "ttfbP95": 387,
-    "availability": 96.8,
-    "n": 31
+    "availability": 96.9,
+    "n": 32
    },
    {
     "slug": "github-pages",
     "name": "GitHub Pages",
-    "ttfbP50": 80,
+    "ttfbP50": 74,
     "ttfbP95": 209,
     "availability": 100,
-    "n": 31
-   },
-   {
-    "slug": "vercel",
-    "name": "Vercel",
-    "ttfbP50": 82,
-    "ttfbP95": 106,
-    "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "deno-deploy",
     "name": "Deno Deploy",
-    "ttfbP50": 85,
+    "ttfbP50": 81,
     "ttfbP95": 176,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "aws-amplify-hosting",
@@ -418,7 +418,7 @@
     "ttfbP50": 88,
     "ttfbP95": 419,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "digitalocean-app-platform",
@@ -426,7 +426,7 @@
     "ttfbP50": 92,
     "ttfbP95": 153,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "cloudflare-workers",
@@ -434,15 +434,15 @@
     "ttfbP50": 106,
     "ttfbP95": 445,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "northflank",
     "name": "Northflank",
-    "ttfbP50": 114,
+    "ttfbP50": 113,
     "ttfbP95": 148,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "cloudflare-pages",
@@ -450,15 +450,15 @@
     "ttfbP50": 133,
     "ttfbP95": 216,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "azure-static-web-apps",
     "name": "Azure Static Web Apps",
-    "ttfbP50": 143,
+    "ttfbP50": 137,
     "ttfbP95": 195,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "gitlab-pages",
@@ -466,15 +466,15 @@
     "ttfbP50": 169,
     "ttfbP95": 362,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "netlify",
     "name": "Netlify",
-    "ttfbP50": 246,
+    "ttfbP50": 243,
     "ttfbP95": 443,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "render",
@@ -482,15 +482,15 @@
     "ttfbP50": 319,
     "ttfbP95": 508,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "fastly-compute",
     "name": "Fastly Compute",
     "ttfbP50": 322,
-    "ttfbP95": 718,
+    "ttfbP95": 779,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "codeberg-pages",
@@ -498,23 +498,23 @@
     "ttfbP50": 359,
     "ttfbP95": 463,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "surge",
     "name": "Surge",
-    "ttfbP50": 415,
+    "ttfbP50": 390,
     "ttfbP95": 637,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "upsun",
     "name": "Upsun (Platform.sh)",
-    "ttfbP50": 442,
+    "ttfbP50": 440,
     "ttfbP95": 559,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "appwrite-sites",
@@ -522,7 +522,7 @@
     "ttfbP50": 556,
     "ttfbP95": 1028,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "koyeb",
@@ -530,7 +530,7 @@
     "ttfbP50": null,
     "ttfbP95": null,
     "availability": 0,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "google-cloud-run",
@@ -538,7 +538,7 @@
     "ttfbP50": null,
     "ttfbP95": null,
     "availability": 0,
-    "n": 31
+    "n": 32
    }
   ],
   "us-west": [
@@ -546,9 +546,17 @@
     "slug": "fly-io",
     "name": "Fly.io",
     "ttfbP50": 34,
-    "ttfbP95": 79,
+    "ttfbP95": 98,
     "availability": 100,
-    "n": 31
+    "n": 32
+   },
+   {
+    "slug": "firebase-hosting",
+    "name": "Firebase Hosting",
+    "ttfbP50": 36,
+    "ttfbP95": 196,
+    "availability": 100,
+    "n": 32
    },
    {
     "slug": "aws-amplify-hosting",
@@ -556,15 +564,7 @@
     "ttfbP50": 39,
     "ttfbP95": 308,
     "availability": 100,
-    "n": 31
-   },
-   {
-    "slug": "firebase-hosting",
-    "name": "Firebase Hosting",
-    "ttfbP50": 40,
-    "ttfbP95": 196,
-    "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "wasmer-edge",
@@ -572,47 +572,47 @@
     "ttfbP50": 44,
     "ttfbP95": 226,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "railway",
     "name": "Railway",
-    "ttfbP50": 60,
+    "ttfbP50": 58,
     "ttfbP95": 113,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "vercel",
     "name": "Vercel",
-    "ttfbP50": 71,
+    "ttfbP50": 70,
     "ttfbP95": 228,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "surge",
     "name": "Surge",
-    "ttfbP50": 78,
+    "ttfbP50": 76,
     "ttfbP95": 280,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "github-pages",
     "name": "GitHub Pages",
-    "ttfbP50": 109,
+    "ttfbP50": 108,
     "ttfbP95": 254,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "digitalocean-app-platform",
     "name": "DigitalOcean App Platform",
-    "ttfbP50": 125,
+    "ttfbP50": 124,
     "ttfbP95": 207,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "cloudflare-workers",
@@ -620,15 +620,15 @@
     "ttfbP50": 130,
     "ttfbP95": 215,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "northflank",
     "name": "Northflank",
-    "ttfbP50": 181,
+    "ttfbP50": 180,
     "ttfbP95": 652,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "heroku",
@@ -636,15 +636,15 @@
     "ttfbP50": 218,
     "ttfbP95": 244,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "deno-deploy",
     "name": "Deno Deploy",
-    "ttfbP50": 230,
+    "ttfbP50": 228,
     "ttfbP95": 295,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "netlify",
@@ -652,15 +652,15 @@
     "ttfbP50": 240,
     "ttfbP95": 460,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "cloudflare-pages",
     "name": "Cloudflare Pages",
-    "ttfbP50": 257,
+    "ttfbP50": 254,
     "ttfbP95": 430,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "azure-static-web-apps",
@@ -668,47 +668,47 @@
     "ttfbP50": 263,
     "ttfbP95": 386,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "render",
     "name": "Render",
     "ttfbP50": 283,
-    "ttfbP95": 394,
+    "ttfbP95": 423,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "gitlab-pages",
     "name": "GitLab Pages",
     "ttfbP50": 300,
-    "ttfbP95": 338,
+    "ttfbP95": 415,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "fastly-compute",
     "name": "Fastly Compute",
-    "ttfbP50": 464,
+    "ttfbP50": 448,
     "ttfbP95": 1092,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "codeberg-pages",
     "name": "Codeberg Pages",
     "ttfbP50": 473,
-    "ttfbP95": 577,
+    "ttfbP95": 579,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "upsun",
     "name": "Upsun (Platform.sh)",
     "ttfbP50": 538,
-    "ttfbP95": 559,
-    "availability": 90.3,
-    "n": 31
+    "ttfbP95": 571,
+    "availability": 90.6,
+    "n": 32
    },
    {
     "slug": "appwrite-sites",
@@ -716,7 +716,7 @@
     "ttfbP50": 609,
     "ttfbP95": 1316,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "koyeb",
@@ -724,7 +724,7 @@
     "ttfbP50": null,
     "ttfbP95": null,
     "availability": 0,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "google-cloud-run",
@@ -732,17 +732,17 @@
     "ttfbP50": null,
     "ttfbP95": null,
     "availability": 0,
-    "n": 31
+    "n": 32
    }
   ],
   "canada": [
    {
     "slug": "fly-io",
     "name": "Fly.io",
-    "ttfbP50": 60,
+    "ttfbP50": 59,
     "ttfbP95": 460,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "heroku",
@@ -750,15 +750,15 @@
     "ttfbP50": 73,
     "ttfbP95": 144,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "firebase-hosting",
     "name": "Firebase Hosting",
-    "ttfbP50": 81,
+    "ttfbP50": 74,
     "ttfbP95": 494,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "github-pages",
@@ -766,23 +766,31 @@
     "ttfbP50": 106,
     "ttfbP95": 154,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "wasmer-edge",
     "name": "Wasmer Edge",
-    "ttfbP50": 112,
+    "ttfbP50": 113,
     "ttfbP95": 238,
-    "availability": 96.8,
-    "n": 31
+    "availability": 96.9,
+    "n": 32
+   },
+   {
+    "slug": "vercel",
+    "name": "Vercel",
+    "ttfbP50": 123,
+    "ttfbP95": 522,
+    "availability": 100,
+    "n": 32
    },
    {
     "slug": "aws-amplify-hosting",
     "name": "AWS Amplify Hosting",
-    "ttfbP50": 123,
-    "ttfbP95": 270,
+    "ttfbP50": 125,
+    "ttfbP95": 399,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "deno-deploy",
@@ -790,23 +798,15 @@
     "ttfbP50": 130,
     "ttfbP95": 410,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "cloudflare-workers",
     "name": "Cloudflare Workers (Static Assets)",
-    "ttfbP50": 130,
-    "ttfbP95": 1183,
-    "availability": 93.3,
-    "n": 31
-   },
-   {
-    "slug": "vercel",
-    "name": "Vercel",
     "ttfbP50": 131,
-    "ttfbP95": 522,
-    "availability": 100,
-    "n": 31
+    "ttfbP95": 3193,
+    "availability": 93.5,
+    "n": 32
    },
    {
     "slug": "digitalocean-app-platform",
@@ -814,15 +814,15 @@
     "ttfbP50": 140,
     "ttfbP95": 220,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "railway",
     "name": "Railway",
-    "ttfbP50": 143,
+    "ttfbP50": 141,
     "ttfbP95": 336,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "cloudflare-pages",
@@ -830,15 +830,15 @@
     "ttfbP50": 210,
     "ttfbP95": 367,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "gitlab-pages",
     "name": "GitLab Pages",
-    "ttfbP50": 213,
+    "ttfbP50": 212,
     "ttfbP95": 352,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "netlify",
@@ -846,7 +846,7 @@
     "ttfbP50": 255,
     "ttfbP95": 310,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "render",
@@ -854,63 +854,63 @@
     "ttfbP50": 336,
     "ttfbP95": 474,
     "availability": 100,
-    "n": 31
+    "n": 32
+   },
+   {
+    "slug": "azure-static-web-apps",
+    "name": "Azure Static Web Apps",
+    "ttfbP50": 352,
+    "ttfbP95": 478,
+    "availability": 100,
+    "n": 32
    },
    {
     "slug": "surge",
     "name": "Surge",
     "ttfbP50": 355,
-    "ttfbP95": 594,
+    "ttfbP95": 623,
     "availability": 100,
-    "n": 31
-   },
-   {
-    "slug": "azure-static-web-apps",
-    "name": "Azure Static Web Apps",
-    "ttfbP50": 355,
-    "ttfbP95": 478,
-    "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "northflank",
     "name": "Northflank",
-    "ttfbP50": 368,
+    "ttfbP50": 365,
     "ttfbP95": 898,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "codeberg-pages",
     "name": "Codeberg Pages",
-    "ttfbP50": 376,
+    "ttfbP50": 374,
     "ttfbP95": 537,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "upsun",
     "name": "Upsun (Platform.sh)",
-    "ttfbP50": 435,
+    "ttfbP50": 437,
     "ttfbP95": 1400,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "appwrite-sites",
     "name": "Appwrite Sites",
-    "ttfbP50": 600,
+    "ttfbP50": 585,
     "ttfbP95": 1175,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "fastly-compute",
     "name": "Fastly Compute",
     "ttfbP50": 634,
-    "ttfbP95": 989,
+    "ttfbP95": 1001,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "koyeb",
@@ -918,7 +918,7 @@
     "ttfbP50": null,
     "ttfbP95": null,
     "availability": 0,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "google-cloud-run",
@@ -926,17 +926,17 @@
     "ttfbP50": null,
     "ttfbP95": null,
     "availability": 0,
-    "n": 31
+    "n": 32
    }
   ],
   "western-europe": [
    {
     "slug": "fly-io",
     "name": "Fly.io",
-    "ttfbP50": 50,
+    "ttfbP50": 49,
     "ttfbP95": 160,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "vercel",
@@ -944,7 +944,7 @@
     "ttfbP50": 53,
     "ttfbP95": 181,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "aws-amplify-hosting",
@@ -952,31 +952,31 @@
     "ttfbP50": 60,
     "ttfbP95": 91,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "codeberg-pages",
     "name": "Codeberg Pages",
-    "ttfbP50": 62,
+    "ttfbP50": 61,
     "ttfbP95": 134,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "firebase-hosting",
     "name": "Firebase Hosting",
     "ttfbP50": 66,
-    "ttfbP95": 107,
+    "ttfbP95": 128,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "railway",
     "name": "Railway",
     "ttfbP50": 80,
     "ttfbP95": 109,
-    "availability": 96.8,
-    "n": 31
+    "availability": 96.9,
+    "n": 32
    },
    {
     "slug": "northflank",
@@ -984,23 +984,23 @@
     "ttfbP50": 83,
     "ttfbP95": 160,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "digitalocean-app-platform",
     "name": "DigitalOcean App Platform",
-    "ttfbP50": 106,
+    "ttfbP50": 104,
     "ttfbP95": 237,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "wasmer-edge",
     "name": "Wasmer Edge",
-    "ttfbP50": 106,
+    "ttfbP50": 104,
     "ttfbP95": 426,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "cloudflare-workers",
@@ -1008,7 +1008,7 @@
     "ttfbP50": 118,
     "ttfbP95": 274,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "upsun",
@@ -1016,7 +1016,7 @@
     "ttfbP50": 128,
     "ttfbP95": 179,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "cloudflare-pages",
@@ -1024,15 +1024,15 @@
     "ttfbP50": 169,
     "ttfbP95": 464,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "appwrite-sites",
     "name": "Appwrite Sites",
     "ttfbP50": 175,
     "ttfbP95": 296,
-    "availability": 96.8,
-    "n": 31
+    "availability": 96.9,
+    "n": 32
    },
    {
     "slug": "github-pages",
@@ -1040,7 +1040,7 @@
     "ttfbP50": 200,
     "ttfbP95": 499,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "azure-static-web-apps",
@@ -1048,7 +1048,7 @@
     "ttfbP50": 222,
     "ttfbP95": 1024,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "netlify",
@@ -1056,7 +1056,7 @@
     "ttfbP50": 304,
     "ttfbP95": 402,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "heroku",
@@ -1064,7 +1064,7 @@
     "ttfbP50": 316,
     "ttfbP95": 382,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "fastly-compute",
@@ -1072,7 +1072,7 @@
     "ttfbP50": 355,
     "ttfbP95": 939,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "deno-deploy",
@@ -1080,7 +1080,7 @@
     "ttfbP50": 382,
     "ttfbP95": 6227,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "render",
@@ -1088,23 +1088,23 @@
     "ttfbP50": 414,
     "ttfbP95": 599,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "gitlab-pages",
     "name": "GitLab Pages",
-    "ttfbP50": 421,
+    "ttfbP50": 419,
     "ttfbP95": 551,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "surge",
     "name": "Surge",
-    "ttfbP50": 747,
+    "ttfbP50": 729,
     "ttfbP95": 960,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "koyeb",
@@ -1112,7 +1112,7 @@
     "ttfbP50": null,
     "ttfbP95": null,
     "availability": 0,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "google-cloud-run",
@@ -1120,7 +1120,7 @@
     "ttfbP50": null,
     "ttfbP95": null,
     "availability": 0,
-    "n": 31
+    "n": 32
    }
   ],
   "uk": [
@@ -1130,15 +1130,15 @@
     "ttfbP50": 31,
     "ttfbP95": 156,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "northflank",
     "name": "Northflank",
-    "ttfbP50": 50,
+    "ttfbP50": 48,
     "ttfbP95": 232,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "aws-amplify-hosting",
@@ -1146,15 +1146,15 @@
     "ttfbP50": 70,
     "ttfbP95": 1083,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "railway",
     "name": "Railway",
-    "ttfbP50": 82,
-    "ttfbP95": 258,
+    "ttfbP50": 83,
+    "ttfbP95": 562,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "digitalocean-app-platform",
@@ -1162,15 +1162,23 @@
     "ttfbP50": 83,
     "ttfbP95": 215,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "codeberg-pages",
     "name": "Codeberg Pages",
-    "ttfbP50": 114,
+    "ttfbP50": 111,
     "ttfbP95": 614,
     "availability": 100,
-    "n": 31
+    "n": 32
+   },
+   {
+    "slug": "cloudflare-workers",
+    "name": "Cloudflare Workers (Static Assets)",
+    "ttfbP50": 131,
+    "ttfbP95": 581,
+    "availability": 100,
+    "n": 32
    },
    {
     "slug": "vercel",
@@ -1178,7 +1186,15 @@
     "ttfbP50": 135,
     "ttfbP95": 501,
     "availability": 100,
-    "n": 31
+    "n": 32
+   },
+   {
+    "slug": "wasmer-edge",
+    "name": "Wasmer Edge",
+    "ttfbP50": 141,
+    "ttfbP95": 572,
+    "availability": 100,
+    "n": 32
    },
    {
     "slug": "github-pages",
@@ -1186,23 +1202,7 @@
     "ttfbP50": 145,
     "ttfbP95": 496,
     "availability": 100,
-    "n": 31
-   },
-   {
-    "slug": "cloudflare-workers",
-    "name": "Cloudflare Workers (Static Assets)",
-    "ttfbP50": 151,
-    "ttfbP95": 581,
-    "availability": 100,
-    "n": 31
-   },
-   {
-    "slug": "wasmer-edge",
-    "name": "Wasmer Edge",
-    "ttfbP50": 157,
-    "ttfbP95": 572,
-    "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "cloudflare-pages",
@@ -1210,23 +1210,31 @@
     "ttfbP50": 177,
     "ttfbP95": 420,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "appwrite-sites",
     "name": "Appwrite Sites",
     "ttfbP50": 194,
     "ttfbP95": 368,
-    "availability": 96.8,
-    "n": 31
+    "availability": 96.9,
+    "n": 32
    },
    {
     "slug": "upsun",
     "name": "Upsun (Platform.sh)",
     "ttfbP50": 206,
-    "ttfbP95": 353,
+    "ttfbP95": 612,
     "availability": 100,
-    "n": 31
+    "n": 32
+   },
+   {
+    "slug": "heroku",
+    "name": "Heroku",
+    "ttfbP50": 250,
+    "ttfbP95": 636,
+    "availability": 100,
+    "n": 32
    },
    {
     "slug": "azure-static-web-apps",
@@ -1234,23 +1242,15 @@
     "ttfbP50": 250,
     "ttfbP95": 943,
     "availability": 100,
-    "n": 31
-   },
-   {
-    "slug": "heroku",
-    "name": "Heroku",
-    "ttfbP50": 251,
-    "ttfbP95": 636,
-    "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "netlify",
     "name": "Netlify",
     "ttfbP50": 311,
-    "ttfbP95": 411,
+    "ttfbP95": 417,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "deno-deploy",
@@ -1258,15 +1258,15 @@
     "ttfbP50": 340,
     "ttfbP95": 441,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "fastly-compute",
     "name": "Fastly Compute",
-    "ttfbP50": 344,
+    "ttfbP50": 341,
     "ttfbP95": 647,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "gitlab-pages",
@@ -1274,7 +1274,7 @@
     "ttfbP50": 373,
     "ttfbP95": 526,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "fly-io",
@@ -1282,7 +1282,7 @@
     "ttfbP50": 401,
     "ttfbP95": 503,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "render",
@@ -1290,15 +1290,15 @@
     "ttfbP50": 413,
     "ttfbP95": 588,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "surge",
     "name": "Surge",
-    "ttfbP50": 744,
+    "ttfbP50": 731,
     "ttfbP95": 1281,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "koyeb",
@@ -1306,7 +1306,7 @@
     "ttfbP50": null,
     "ttfbP95": null,
     "availability": 0,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "google-cloud-run",
@@ -1314,7 +1314,7 @@
     "ttfbP50": null,
     "ttfbP95": null,
     "availability": 0,
-    "n": 31
+    "n": 32
    }
   ],
   "india": [
@@ -1324,15 +1324,15 @@
     "ttfbP50": 20,
     "ttfbP95": 168,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "vercel",
     "name": "Vercel",
-    "ttfbP50": 55,
+    "ttfbP50": 47,
     "ttfbP95": 496,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "cloudflare-workers",
@@ -1340,7 +1340,7 @@
     "ttfbP50": 186,
     "ttfbP95": 467,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "github-pages",
@@ -1348,7 +1348,7 @@
     "ttfbP50": 250,
     "ttfbP95": 1242,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "wasmer-edge",
@@ -1356,15 +1356,15 @@
     "ttfbP50": 297,
     "ttfbP95": 450,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "northflank",
     "name": "Northflank",
-    "ttfbP50": 337,
+    "ttfbP50": 316,
     "ttfbP95": 775,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "aws-amplify-hosting",
@@ -1372,15 +1372,15 @@
     "ttfbP50": 348,
     "ttfbP95": 852,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "railway",
     "name": "Railway",
-    "ttfbP50": 365,
+    "ttfbP50": 366,
     "ttfbP95": 505,
-    "availability": 90.3,
-    "n": 31
+    "availability": 90.6,
+    "n": 32
    },
    {
     "slug": "digitalocean-app-platform",
@@ -1388,7 +1388,7 @@
     "ttfbP50": 366,
     "ttfbP95": 525,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "fastly-compute",
@@ -1396,7 +1396,7 @@
     "ttfbP50": 386,
     "ttfbP95": 1349,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "render",
@@ -1404,7 +1404,7 @@
     "ttfbP50": 416,
     "ttfbP95": 796,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "azure-static-web-apps",
@@ -1412,7 +1412,7 @@
     "ttfbP50": 495,
     "ttfbP95": 909,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "netlify",
@@ -1420,7 +1420,7 @@
     "ttfbP50": 557,
     "ttfbP95": 900,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "fly-io",
@@ -1428,7 +1428,7 @@
     "ttfbP50": 559,
     "ttfbP95": 1433,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "cloudflare-pages",
@@ -1436,7 +1436,7 @@
     "ttfbP50": 617,
     "ttfbP95": 1177,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "codeberg-pages",
@@ -1444,7 +1444,7 @@
     "ttfbP50": 726,
     "ttfbP95": 996,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "heroku",
@@ -1452,15 +1452,15 @@
     "ttfbP50": 760,
     "ttfbP95": 1106,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "gitlab-pages",
     "name": "GitLab Pages",
-    "ttfbP50": 793,
+    "ttfbP50": 778,
     "ttfbP95": 1537,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "upsun",
@@ -1468,7 +1468,7 @@
     "ttfbP50": 823,
     "ttfbP95": 1306,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "appwrite-sites",
@@ -1476,23 +1476,23 @@
     "ttfbP50": 847,
     "ttfbP95": 1261,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "deno-deploy",
     "name": "Deno Deploy",
-    "ttfbP50": 922,
+    "ttfbP50": 894,
     "ttfbP95": 1113,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "surge",
     "name": "Surge",
-    "ttfbP50": 1655,
+    "ttfbP50": 1621,
     "ttfbP95": 1826,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "koyeb",
@@ -1500,7 +1500,7 @@
     "ttfbP50": null,
     "ttfbP95": null,
     "availability": 0,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "google-cloud-run",
@@ -1508,7 +1508,7 @@
     "ttfbP50": null,
     "ttfbP95": null,
     "availability": 0,
-    "n": 31
+    "n": 32
    }
   ],
   "singapore": [
@@ -1518,15 +1518,15 @@
     "ttfbP50": 23,
     "ttfbP95": 126,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "fly-io",
     "name": "Fly.io",
-    "ttfbP50": 27,
+    "ttfbP50": 26,
     "ttfbP95": 226,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "railway",
@@ -1534,15 +1534,15 @@
     "ttfbP50": 29,
     "ttfbP95": 233,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "aws-amplify-hosting",
     "name": "AWS Amplify Hosting",
     "ttfbP50": 36,
-    "ttfbP95": 373,
+    "ttfbP95": 987,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "vercel",
@@ -1550,7 +1550,7 @@
     "ttfbP50": 41,
     "ttfbP95": 191,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "wasmer-edge",
@@ -1558,15 +1558,15 @@
     "ttfbP50": 41,
     "ttfbP95": 138,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "digitalocean-app-platform",
     "name": "DigitalOcean App Platform",
     "ttfbP50": 91,
-    "ttfbP95": 455,
+    "ttfbP95": 461,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "cloudflare-workers",
@@ -1574,7 +1574,7 @@
     "ttfbP50": 106,
     "ttfbP95": 185,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "northflank",
@@ -1582,7 +1582,7 @@
     "ttfbP50": 213,
     "ttfbP95": 487,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "fastly-compute",
@@ -1590,7 +1590,7 @@
     "ttfbP50": 225,
     "ttfbP95": 1406,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "cloudflare-pages",
@@ -1598,15 +1598,15 @@
     "ttfbP50": 228,
     "ttfbP95": 772,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "azure-static-web-apps",
     "name": "Azure Static Web Apps",
-    "ttfbP50": 234,
+    "ttfbP50": 228,
     "ttfbP95": 801,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "github-pages",
@@ -1614,15 +1614,15 @@
     "ttfbP50": 264,
     "ttfbP95": 436,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "render",
     "name": "Render",
     "ttfbP50": 344,
-    "ttfbP95": 446,
+    "ttfbP95": 521,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "netlify",
@@ -1630,23 +1630,23 @@
     "ttfbP50": 453,
     "ttfbP95": 548,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "codeberg-pages",
     "name": "Codeberg Pages",
     "ttfbP50": 525,
-    "ttfbP95": 802,
+    "ttfbP95": 1870,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "heroku",
     "name": "Heroku",
-    "ttfbP50": 690,
+    "ttfbP50": 686,
     "ttfbP95": 722,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "upsun",
@@ -1654,23 +1654,23 @@
     "ttfbP50": 696,
     "ttfbP95": 1958,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "deno-deploy",
     "name": "Deno Deploy",
-    "ttfbP50": 745,
+    "ttfbP50": 740,
     "ttfbP95": 1099,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "gitlab-pages",
     "name": "GitLab Pages",
-    "ttfbP50": 765,
+    "ttfbP50": 764,
     "ttfbP95": 990,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "appwrite-sites",
@@ -1678,7 +1678,7 @@
     "ttfbP50": 895,
     "ttfbP95": 1459,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "surge",
@@ -1686,7 +1686,7 @@
     "ttfbP50": 917,
     "ttfbP95": 1566,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "koyeb",
@@ -1694,7 +1694,7 @@
     "ttfbP50": null,
     "ttfbP95": null,
     "availability": 0,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "google-cloud-run",
@@ -1702,17 +1702,25 @@
     "ttfbP50": null,
     "ttfbP95": null,
     "availability": 0,
-    "n": 31
+    "n": 32
    }
   ],
   "australia": [
    {
+    "slug": "firebase-hosting",
+    "name": "Firebase Hosting",
+    "ttfbP50": 26,
+    "ttfbP95": 297,
+    "availability": 100,
+    "n": 32
+   },
+   {
     "slug": "fly-io",
     "name": "Fly.io",
     "ttfbP50": 30,
-    "ttfbP95": 147,
+    "ttfbP95": 218,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "aws-amplify-hosting",
@@ -1720,47 +1728,39 @@
     "ttfbP50": 35,
     "ttfbP95": 231,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "cloudflare-workers",
     "name": "Cloudflare Workers (Static Assets)",
-    "ttfbP50": 82,
+    "ttfbP50": 80,
     "ttfbP95": 295,
     "availability": 100,
-    "n": 31
-   },
-   {
-    "slug": "firebase-hosting",
-    "name": "Firebase Hosting",
-    "ttfbP50": 113,
-    "ttfbP95": 297,
-    "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "vercel",
     "name": "Vercel",
-    "ttfbP50": 165,
+    "ttfbP50": 129,
     "ttfbP95": 681,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "cloudflare-pages",
     "name": "Cloudflare Pages",
-    "ttfbP50": 250,
+    "ttfbP50": 200,
     "ttfbP95": 727,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "github-pages",
     "name": "GitHub Pages",
-    "ttfbP50": 269,
+    "ttfbP50": 254,
     "ttfbP95": 1291,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "digitalocean-app-platform",
@@ -1768,7 +1768,7 @@
     "ttfbP50": 291,
     "ttfbP95": 780,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "render",
@@ -1776,31 +1776,31 @@
     "ttfbP50": 293,
     "ttfbP95": 389,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "fastly-compute",
     "name": "Fastly Compute",
     "ttfbP50": 373,
-    "ttfbP95": 2178,
+    "ttfbP95": 2497,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "netlify",
     "name": "Netlify",
-    "ttfbP50": 421,
+    "ttfbP50": 420,
     "ttfbP95": 553,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "azure-static-web-apps",
     "name": "Azure Static Web Apps",
-    "ttfbP50": 487,
+    "ttfbP50": 486,
     "ttfbP95": 799,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "wasmer-edge",
@@ -1808,7 +1808,7 @@
     "ttfbP50": 492,
     "ttfbP95": 717,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "railway",
@@ -1816,7 +1816,15 @@
     "ttfbP50": 530,
     "ttfbP95": 718,
     "availability": 100,
-    "n": 31
+    "n": 32
+   },
+   {
+    "slug": "heroku",
+    "name": "Heroku",
+    "ttfbP50": 677,
+    "ttfbP95": 960,
+    "availability": 100,
+    "n": 32
    },
    {
     "slug": "gitlab-pages",
@@ -1824,23 +1832,15 @@
     "ttfbP50": 687,
     "ttfbP95": 764,
     "availability": 100,
-    "n": 31
-   },
-   {
-    "slug": "heroku",
-    "name": "Heroku",
-    "ttfbP50": 752,
-    "ttfbP95": 960,
-    "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "deno-deploy",
     "name": "Deno Deploy",
-    "ttfbP50": 852,
+    "ttfbP50": 843,
     "ttfbP95": 938,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "codeberg-pages",
@@ -1848,23 +1848,23 @@
     "ttfbP50": 902,
     "ttfbP95": 1323,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "upsun",
     "name": "Upsun (Platform.sh)",
-    "ttfbP50": 980,
+    "ttfbP50": 975,
     "ttfbP95": 1154,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "northflank",
     "name": "Northflank",
-    "ttfbP50": 1160,
+    "ttfbP50": 1139,
     "ttfbP95": 1343,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "surge",
@@ -1872,15 +1872,15 @@
     "ttfbP50": 1203,
     "ttfbP95": 1711,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "appwrite-sites",
     "name": "Appwrite Sites",
-    "ttfbP50": 1869,
+    "ttfbP50": 1866,
     "ttfbP95": 2904,
     "availability": 100,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "koyeb",
@@ -1888,7 +1888,7 @@
     "ttfbP50": null,
     "ttfbP95": null,
     "availability": 0,
-    "n": 31
+    "n": 32
    },
    {
     "slug": "google-cloud-run",
@@ -1896,14 +1896,14 @@
     "ttfbP50": null,
     "ttfbP95": null,
     "availability": 0,
-    "n": 31
+    "n": 32
    }
   ]
  },
  "biggestMover": {
   "slug": "netlify",
   "name": "Netlify",
-  "deltaTtfbP50": -125
+  "deltaTtfbP50": -124
  },
  "changes": []
 }

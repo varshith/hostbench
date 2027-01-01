@@ -1,9 +1,9 @@
 {
  "month": "2026-12",
- "generatedAt": "2026-12-31T18:44:45.702Z",
+ "generatedAt": "2027-01-01T00:33:07.579Z",
  "periodStart": "2026-12-01T10:54:17.719Z",
  "periodEnd": "2026-12-31T18:44:43.801Z",
- "partial": true,
+ "partial": false,
  "sampleCount": 16320,
  "hostCount": 24,
  "ranking": [
